@@ -1,0 +1,30 @@
+{
+  "name": "itdel-service-users",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "scripts": {
+    "db:sync": "ts-node scripts/sync.ts",
+    "db:backup": "ts-node scripts/backup.ts",
+    "db:migrate": "ts-node scripts/migrate.ts",
+    "db:seed": "ts-node scripts/seed.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "moment": "^2.30.1",
+    "pg": "^8.20.0",
+    "pg-hstore": "^2.3.4",
+    "sequelize": "^6.37.8"
+  },
+  "devDependencies": {
+    "@types/dotenv": "^6.1.1",
+    "@types/moment": "^2.11.29",
+    "@types/node": "^25.4.0",
+    "@types/sequelize": "^4.28.20",
+    "@types/uuid": "^10.0.0",
+    "ts-node": "^10.9.2"
+  }
+}
